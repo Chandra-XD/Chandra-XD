@@ -66,6 +66,8 @@ Kalo project gw kepake dan mau traktir kopi:
 
 ![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=Chandra-XD&theme=radical&hide_border=true)
 
+![ular kontribusi](https://raw.githubusercontent.com/Chandra-XD/Chandra-XD/output/github-contribution-grid-snake.svg)
+
 </div>
 
 ---
