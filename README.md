@@ -8,6 +8,8 @@
 
 Hobi nyari kesibukan di RL, apa aja. Kalo lagi niat, gw bikin project gabutan hasil mecut AI hehe.
 
+![Profile views](https://komarev.com/ghpvc/?username=Chandra-XD&color=blueviolet&style=flat-square)
+
 </div>
 
 ---
