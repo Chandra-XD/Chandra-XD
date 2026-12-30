@@ -9,6 +9,8 @@
 Hobi nyari kesibukan di RL, apa aja. Kalo lagi niat, gw bikin project gabutan hasil mecut AI hehe.
 
 ![Profile views](https://komarev.com/ghpvc/?username=Chandra-XD&color=blueviolet&style=flat-square)
+![Followers](https://img.shields.io/github/followers/Chandra-XD?style=flat-square&color=blueviolet)
+![ItsukaChan stars](https://img.shields.io/github/stars/Chandra-XD/ItsukaChan?style=flat-square&color=yellow)
 
 </div>
 
@@ -79,6 +81,8 @@ Kalo project gw kepake dan mau traktir kopi:
 ![Jam produktif](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Chandra-XD&theme=radical&utcOffset=7)
 
 ![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=Chandra-XD&theme=radical&hide_border=true)
+
+![Grafik aktivitas](https://github-readme-activity-graph.vercel.app/graph?username=Chandra-XD&theme=react-dark&hide_border=true)
 
 ![ular kontribusi](https://raw.githubusercontent.com/Chandra-XD/Chandra-XD/output/github-contribution-grid-snake.svg)
 
