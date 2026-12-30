@@ -68,9 +68,11 @@ Kalo project gw kepake dan mau traktir kopi:
 
 <div align="center">
 
-![Chandra-XD GitHub stats](https://github-readme-stats.vercel.app/api?username=Chandra-XD&show_icons=true&theme=radical&hide_border=true)
+![Chandra-XD GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Chandra-XD&theme=radical)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Chandra-XD&layout=compact&theme=radical&hide_border=true)
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Chandra-XD&theme=radical)
+
+![Most commit language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Chandra-XD&theme=radical)
 
 ![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=Chandra-XD&theme=radical&hide_border=true)
 
