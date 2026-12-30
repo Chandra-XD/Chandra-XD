@@ -74,6 +74,10 @@ Kalo project gw kepake dan mau traktir kopi:
 
 ![Most commit language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Chandra-XD&theme=radical)
 
+![GitHub stats detail](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Chandra-XD&theme=radical)
+
+![Jam produktif](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Chandra-XD&theme=radical&utcOffset=7)
+
 ![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=Chandra-XD&theme=radical&hide_border=true)
 
 ![ular kontribusi](https://raw.githubusercontent.com/Chandra-XD/Chandra-XD/output/github-contribution-grid-snake.svg)
