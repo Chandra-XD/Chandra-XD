@@ -20,10 +20,14 @@ Hobi nyari kesibukan di RL, apa aja. Kalo lagi niat, gw bikin project gabutan ha
 - ⚙️ Otomasi pake JavaScript / Node.js
 - 🧠 Tools AI buat bantu kerjaan sehari-hari
 - 🌐 Hosting bot & server kecil-kecilan
+- 🎮 Bikin game Roblox pake Luau
 
 ## 🚀 Project pilihan
 
-- **[ItsukaChan](https://github.com/Chandra-XD/ItsukaChan)** — WhatsApp bot simpel, fokus downloader & self-bot.
+- **[ItsukaChan](https://github.com/Chandra-XD/ItsukaChan)** — WhatsApp bot simpel, fokus downloader & self-bot. ⭐ 148 stars
+- **[[NEW] Chaos Island: Absurd Disasters](https://www.roblox.com/games/135619610220411/Chaos-Island-Absurd-Disasters)** — game Roblox survival 12 bencana acak, 5 map berganti, bangunan hancur berkeping-keping, kendaraan, voice chat.
+- **[temp-email-bot](https://github.com/Chandra-XD/temp-email-bot)** — bot Telegram email sementara buat terima OTP/verifikasi.
+- **[ppgwe](https://github.com/Chandra-XD/ppgwe)** — halaman portofolio pribadi, live di [pnggilajacn.vercel.app](https://pnggilajacn.vercel.app/).
 
 ## 🛠️ Tech yang sering gw pake
 
@@ -34,6 +38,8 @@ Hobi nyari kesibukan di RL, apa aja. Kalo lagi niat, gw bikin project gabutan ha
 ![Telegram](https://img.shields.io/badge/Telegram%20Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Roblox](https://img.shields.io/badge/Roblox-000000?style=for-the-badge&logo=roblox&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
 
 </div>
 
