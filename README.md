@@ -4,7 +4,7 @@
 
 # Halo bang 👋 Gw Candra
 
-**Panggil aja cn** · 19 tahun · asli Blora, Jawa Tengah · sekarang di Citeureup, Jawa Barat
+**Panggil aja cn** · 20 tahun · asli Blora, Jawa Tengah · sekarang di Citeureup, Jawa Barat
 
 Hobi nyari kesibukan di RL, apa aja. Kalo lagi niat, gw bikin project gabutan hasil mecut AI hehe.
 
